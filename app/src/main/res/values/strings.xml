@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">TorneoApp</string>
+    <string name="team_name_req">Nombre del equipo *</string>
+    <string name="teams_title">Equipos</string>
+    <string name="team_details_title">Detalles del Equipo</string>
+    <string name="add_team_title">Añadir Equipo</string>
+    <string name="edit_team_title">Editar Equipo</string>
+    <string name="players_title">Jugadores</string>
+    <string name="add_player_title">Añadir Jugador</string>
+    <string name="player_name_req">Nombre del Jugador *</string>
+    <string name="save_action">Guardar</string>
+    <string name="delete_action">Eliminar</string>
+    <string name="add_player">Añadir Jugador</string>
+</resources>
